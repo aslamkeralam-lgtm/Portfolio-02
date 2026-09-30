@@ -23,6 +23,9 @@ import Twenty from "../../Images/Archives/9.png";
 import TwentyOne from "../../Images/Archives/10.png";
 import TwentyTwo from "../../Images/Archives/11.png";
 import TwentyThree from "../../Images/Archives/12.png";
+import TwentyFour from "../../Images/Archives/13.png";
+import TwentyFive from "../../Images/Archives/14.png";
+import TwentySix from "../../Images/Archives/15.png";
 
 const images = [
   { id: "one", src: One },
@@ -48,6 +51,9 @@ const images = [
   { id: "twenty-one", src: TwentyOne },
   { id: "twenty-two", src: TwentyTwo },
   { id: "twenty-three", src: TwentyThree },
+  { id: "twenty-four", src: TwentyFour },
+  { id: "twenty-five", src: TwentyFive },
+  { id: "twenty-six", src: TwentySix },
 ];
 
 const shuffleImages = (items) => {
