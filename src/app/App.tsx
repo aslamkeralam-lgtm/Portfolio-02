@@ -11,6 +11,7 @@ import RaydiusCaseStudyPage from "../pages/RaydiusCaseStudyPage.jsx";
 import TradingAppCaseStudy from "../pages/TradingAppCaseStudyPage.jsx";
 import Archives from "../pages/Archives.jsx";
 import SobhaCaseStudy from "../pages/SobhaCaseStudy";
+import BoxivaCaseStudy from "../pages/BoxivaCaseStudy";
 
 const getRoute = () => {
   const pathname = window.location.pathname;
@@ -23,6 +24,7 @@ const getRoute = () => {
   if (pathname === "/resume") return "resume";
   if (pathname === "/archives") return "archives";
   if (pathname === "/comingsoon") return "comingsoon";
+  if (pathname === "/boxiva") return "boxiva";
   return "design";
 };
 
@@ -72,6 +74,8 @@ export default function App() {
           <ResumePage />
         ) : route === "archives" ? (
           <Archives />
+        ) : route === "boxiva" ? (
+          <BoxivaCaseStudy />
         ) : (
           <DesignPage onNavigate={navigate} />
         )}

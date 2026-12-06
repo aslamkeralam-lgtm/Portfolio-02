@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#EFE8DD"/>
+  <rect x="80" y="80" width="1440" height="740" rx="4" fill="#FAF7F2" stroke="#E4DED3" stroke-width="2"/>
+  <rect x="205" y="205" width="1190" height="490" rx="2" fill="#585E71"/>
+  <text x="800" y="422" fill="#FAF7F2" font-family="Georgia, serif" font-size="92" text-anchor="middle">BOXIVA</text>
+  <text x="800" y="492" fill="#EFE8DD" font-family="Inter, Arial, sans-serif" font-size="28" letter-spacing="8" text-anchor="middle">LUXURY GIFTING · 2019</text>
+</svg>

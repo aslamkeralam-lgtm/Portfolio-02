@@ -5,6 +5,7 @@ import Cover2 from "../../Images/Cover/coverIG.png";
 import Cover3 from "../../Images/Cover/Cover3.png";
 import Cover4 from "../../Images/Cover/Cover4.png";
 import SobhaCover from "../../Images/case 5/Cover.png";
+import BoxivaCover from "../../Images/case 6/Cover.png";
 
 interface CaseStudyProject {
   title: string;
@@ -70,6 +71,16 @@ const projects: CaseStudyProject[] = [
     year: "2020",
     route: "sobha",
     imageUrl: SobhaCover,
+  },
+  {
+    title: "Boxiva: Taking a Luxury Gifting Brand Online",
+    subtitle:
+      "A complete e-commerce website and custom Shopify theme for a luxury gifting business making its first move into online sales.",
+    description: "...",
+    bgColor: "",
+    year: "2019",
+    route: "boxiva",
+    imageUrl: BoxivaCover,
   },
 ];
 
