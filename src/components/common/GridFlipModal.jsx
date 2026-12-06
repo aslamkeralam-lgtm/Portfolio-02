@@ -61,7 +61,10 @@ const shuffleImages = (items) => {
 
   for (let index = shuffled.length - 1; index > 0; index -= 1) {
     const swapIndex = Math.floor(Math.random() * (index + 1));
-    [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
+    [shuffled[index], shuffled[swapIndex]] = [
+      shuffled[swapIndex],
+      shuffled[index],
+    ];
   }
 
   return shuffled;
@@ -83,17 +86,22 @@ export default function GridFlipModal() {
   };
 
   const goToPrevious = () => {
-    setActiveIndex((current) => (current === 0 ? shuffledImages.length - 1 : current - 1));
+    setActiveIndex((current) =>
+      current === 0 ? shuffledImages.length - 1 : current - 1,
+    );
   };
 
   const goToNext = () => {
-    setActiveIndex((current) => (current === shuffledImages.length - 1 ? 0 : current + 1));
+    setActiveIndex((current) =>
+      current === shuffledImages.length - 1 ? 0 : current + 1,
+    );
   };
 
   const currentImage = shuffledImages[activeIndex];
 
   return (
     <div className="grid-flip-wrapper">
+      <h1 className="sr-only">Design Archives</h1>
       <div className="boxes-container">
         {shuffledImages.map((img, index) => (
           <button
@@ -112,12 +120,18 @@ export default function GridFlipModal() {
       </div>
 
       <div className={`modal ${isOpen ? "is-open" : ""}`} aria-hidden={!isOpen}>
-        <div className="overlay" onClick={closeModal} role="button" tabIndex={0} onKeyDown={(event) => {
-          if (event.key === "Enter" || event.key === " ") {
-            event.preventDefault();
-            closeModal();
-          }
-        }} />
+        <div
+          className="overlay"
+          onClick={closeModal}
+          role="button"
+          tabIndex={0}
+          onKeyDown={(event) => {
+            if (event.key === "Enter" || event.key === " ") {
+              event.preventDefault();
+              closeModal();
+            }
+          }}
+        />
 
         <button
           type="button"

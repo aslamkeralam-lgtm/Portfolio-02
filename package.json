@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "build": "vite build",
+    "build": "vite build && tsx scripts/prerender.tsx",
     "dev": "vite"
   },
   "dependencies": {
@@ -53,6 +53,7 @@
     "react-day-picker": "8.10.1",
     "react-dnd": "16.0.1",
     "react-dnd-html5-backend": "16.0.1",
+    "react-helmet-async": "^3.2.0",
     "react-hook-form": "7.55.0",
     "react-icons": "^5.6.0",
     "react-popper": "2.3.0",
@@ -68,8 +69,12 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.1.12",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "4.7.0",
     "tailwindcss": "4.1.12",
+    "tsx": "^4.23.15",
     "vite": "6.3.5"
   },
   "peerDependencies": {

@@ -9,3 +9,5 @@ declare module "*.webp";
 declare module "*.bmp";
 declare module "*.ico";
 declare module "*.pdf";
+declare module "*.avif";
+declare module "*.css";

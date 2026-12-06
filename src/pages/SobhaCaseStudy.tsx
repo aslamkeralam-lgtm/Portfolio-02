@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
+import { SEO } from "../components/SEO";
 import SobhaHero from "../Images/case 5/SOBHAhero.png";
 import SobhaFinal1 from "../Images/case 5/SOBHA3.png";
 import SobhaFinal2 from "../Images/case 5/SOBHA4.png";
@@ -772,6 +773,12 @@ export default function SobhaCaseStudy() {
 
   return (
     <div className="min-h-screen bg-[#F7F8FC] font-[Inter,sans-serif] text-[#4A4A4A]">
+      <SEO
+        title="SOBHA Real Estate Website Case Study | Aslam K"
+        description="UX and design system work for SOBHA's real estate website, improving navigation, responsiveness, performance and large-scale content management."
+        path="/sobha"
+      />
+
       <div className="mx-auto max-w-[1200px] px-6 py-16 md:py-24">
         <motion.header
           initial={{ opacity: 0, y: 16 }}

@@ -11,9 +11,12 @@ export function Hero() {
           className="max-w-full w-full"
         >
           <div className="flex flex-col gap-6 w-full">
-            <p className="text-[clamp(1.75rem,4vw,2.5rem)] leading-[1.3] tracking-tight font-medium">
-              I craft intuitive, accessible, and high-performing digital experiences. I specialize in bridging the gap between design and development—delivering user-centered interfaces that are both visually engaging and technically sound.
-            </p>
+            <h1 className="text-[clamp(1.75rem,4vw,2.5rem)] leading-[1.3] tracking-tight font-medium">
+              I craft intuitive, accessible, and high-performing digital
+              experiences. I specialize in bridging the gap between design and
+              development—delivering user-centered interfaces that are both
+              visually engaging and technically sound.
+            </h1>
 
             <div className="flex flex-wrap items-center gap-6">
               <a

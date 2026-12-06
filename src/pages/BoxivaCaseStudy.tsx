@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
+import { SEO } from "../components/SEO";
 
 import boxiva1 from "../Images/case 6/boxiva1.png";
 import boxiva3 from "../Images/case 6/boxvia3.png";
@@ -362,6 +363,11 @@ export default function BoxivaCaseStudy() {
 
   return (
     <div className="min-h-screen bg-[#F7F8FC] font-[Inter,sans-serif] text-[#4A4A4A]">
+      <SEO
+        title="Boxiva Luxury Gifting Website Case Study | Aslam K"
+        description="UX and interface design for Boxiva's luxury gifting platform, spanning discovery, navigation, hampers and corporate gifting journeys."
+        path="/boxiva"
+      />
       <nav
         aria-label="Boxiva case study sections"
         className="hidden xl:block fixed left-4 top-32 z-40 w-44"

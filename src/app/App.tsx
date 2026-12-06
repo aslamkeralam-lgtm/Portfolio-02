@@ -14,6 +14,7 @@ import SobhaCaseStudy from "../pages/SobhaCaseStudy";
 import BoxivaCaseStudy from "../pages/BoxivaCaseStudy";
 
 const getRoute = () => {
+  if (typeof window === "undefined") return "design";
   const pathname = window.location.pathname;
   if (pathname === "/metercube") return "metercube";
   if (pathname === "/igapp") return "igapp";
