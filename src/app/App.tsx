@@ -9,13 +9,15 @@ import { ResumePage } from "../pages/ResumePage";
 import { ComingSoonPage } from "../pages/ComingSoonPage";
 import RaydiusCaseStudyPage from "../pages/RaydiusCaseStudyPage.jsx";
 import TradingAppCaseStudy from "../pages/TradingAppCaseStudyPage.jsx";
-import  Archives  from "../pages/Archives.jsx";
+import Archives from "../pages/Archives.jsx";
+import SobhaCaseStudy from "../pages/SobhaCaseStudy";
 
 const getRoute = () => {
   const pathname = window.location.pathname;
   if (pathname === "/metercube") return "metercube";
   if (pathname === "/igapp") return "igapp";
   if (pathname === "/raydius") return "raydius";
+  if (pathname === "/sobha") return "sobha";
   if (pathname === "/tradingapp") return "tradingapp";
   if (pathname === "/photo") return "photo";
   if (pathname === "/resume") return "resume";
@@ -55,10 +57,15 @@ export default function App() {
           <IGappCaseStudyPage />
         ) : route === "raydius" ? (
           <RaydiusCaseStudyPage />
+        ) : route === "sobha" ? (
+          <SobhaCaseStudy />
         ) : route === "tradingapp" ? (
           <TradingAppCaseStudy />
         ) : route === "comingsoon" ? (
-          <ComingSoonPage title="Stay Tuned!" description="This page is coming soon. Check back for updates." />
+          <ComingSoonPage
+            title="Stay Tuned!"
+            description="This page is coming soon. Check back for updates."
+          />
         ) : route === "photo" ? (
           <PhotoPage />
         ) : route === "resume" ? (

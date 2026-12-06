@@ -49,16 +49,6 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
           >
             Resume
           </a>
-          <a
-            href="archives"
-            onClick={(event) => {
-              event.preventDefault();
-              handleNavigate("archives");
-            }}
-            className={`transition-colors ${currentRoute === "archives" ? "text-foreground font-semibold" : "text-foreground/70 hover:text-foreground"}`}
-          >
-            Archives
-          </a>
         </div>
       </div>
     </motion.nav>

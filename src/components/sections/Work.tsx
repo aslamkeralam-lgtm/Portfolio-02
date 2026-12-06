@@ -4,6 +4,7 @@ import Cover1 from "../../Images/Cover/Cover.png";
 import Cover2 from "../../Images/Cover/coverIG.png";
 import Cover3 from "../../Images/Cover/Cover3.png";
 import Cover4 from "../../Images/Cover/Cover4.png";
+import SobhaCover from "../../Images/case 5/Cover.png";
 
 interface CaseStudyProject {
   title: string;
@@ -17,8 +18,10 @@ interface CaseStudyProject {
 
 const projects: CaseStudyProject[] = [
   {
-    title: "Navigating Volatility: A UX Redesign of IG's Mobile App with Crypto at the Core",
-    subtitle: "IG Group needed its mobile trading app to evolve — faster markets, new asset classes, and a growing base of crypto-curious traders demanded more than incremental",
+    title:
+      "Navigating Volatility: A UX Redesign of IG's Mobile App with Crypto at the Core",
+    subtitle:
+      "IG Group needed its mobile trading app to evolve — faster markets, new asset classes, and a growing base of crypto-curious traders demanded more than incremental",
     description: "...",
     bgColor: "",
     year: "2026",
@@ -26,8 +29,10 @@ const projects: CaseStudyProject[] = [
     imageUrl: Cover4, // ← your screenshot here
   },
   {
-    title: "Designing the Trading Experience for Raydius — Europe's First On-Venue 24-Hour Turbo Warrant Issuer",
-    subtitle: "Raydius, a Frankfurt-based turbo warrant issuer under IG Group, needed a platform that matched the sophistication of its products with an equally credible and intuitive experience.",
+    title:
+      "Designing the Trading Experience for Raydius — Europe's First On-Venue 24-Hour Turbo Warrant Issuer",
+    subtitle:
+      "Raydius, a Frankfurt-based turbo warrant issuer under IG Group, needed a platform that matched the sophistication of its products with an equally credible and intuitive experience.",
     description: "...",
     bgColor: "",
     year: "2025",
@@ -35,8 +40,10 @@ const projects: CaseStudyProject[] = [
     imageUrl: Cover3, // ← your screenshot here
   },
   {
-    title: "Designing a Premium Lifestyle eCommerce Experience for Bengaluru Homeowners",
-    subtitle: "Metercube is a Bengaluru-based premium furniture and home décor brand curating quality lifestyle products for discerning urban homeowners. ",
+    title:
+      "Designing a Premium Lifestyle eCommerce Experience for Bengaluru Homeowners",
+    subtitle:
+      "Metercube is a Bengaluru-based premium furniture and home décor brand curating quality lifestyle products for discerning urban homeowners. ",
     description: "...",
     bgColor: "",
     year: "2021",
@@ -44,13 +51,25 @@ const projects: CaseStudyProject[] = [
     imageUrl: Cover1, // ← your screenshot here
   },
   {
-    title: "Introducing a Volume-Based Rebate Program at IG to Boost Adoption of Underused Instruments Across UK, APAC & EM (Europe)",
-    subtitle: "IG Group is the No. 1 CFD provider, offering instruments like indices, FX, gold, and commodities. While indices and FX dominated trading activity",
+    title:
+      "Introducing a Volume-Based Rebate Program at IG to Boost Adoption of Underused Instruments Across UK, APAC & EM (Europe)",
+    subtitle:
+      "IG Group is the No. 1 CFD provider, offering instruments like indices, FX, gold, and commodities. While indices and FX dominated trading activity",
     description: "...",
     bgColor: "",
     year: "2024",
     route: "igapp",
     imageUrl: Cover2, // ← your screenshot here
+  },
+  {
+    title: "SOBHA: From Outdated Site to Lead-Generating Brand Experience",
+    subtitle:
+      "A complete redesign and custom WordPress build of SOBHA's corporate website, now the company's main source of leads. Making a luxury real estate brand easy to explore across 14 cities",
+    description: "...",
+    bgColor: "",
+    year: "2020",
+    route: "sobha",
+    imageUrl: SobhaCover,
   },
 ];
 
@@ -73,7 +92,8 @@ export function Work({ onNavigate }: WorkProps) {
             CASE STUDIES
           </h2>
           <p className="text-lg text-gray-600">
-            Selected works I have done as a UX designer. I believe the best design is invisible, it supports user to make a better decision.
+            Selected works I have done as a UX designer. I believe the best
+            design is invisible, it supports user to make a better decision.
           </p>
         </motion.div>
 
@@ -83,7 +103,9 @@ export function Work({ onNavigate }: WorkProps) {
               key={index}
               project={project}
               index={index}
-              onClick={project.route ? () => onNavigate(project.route!) : undefined}
+              onClick={
+                project.route ? () => onNavigate(project.route!) : undefined
+              }
             />
           ))}
         </div>
