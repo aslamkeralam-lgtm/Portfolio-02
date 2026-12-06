@@ -21,7 +21,22 @@ const routes = [
 
 const projectRoot = process.cwd();
 const distDir = path.join(projectRoot, "dist");
-const template = fs.readFileSync(path.join(projectRoot, "index.html"), "utf8");
+const template = fs.readFileSync(path.join(distDir, "index.html"), "utf8");
+
+const manifestPath = path.join(distDir, ".vite", "manifest.json");
+const manifest = fs.existsSync(manifestPath)
+  ? JSON.parse(fs.readFileSync(manifestPath, "utf8"))
+  : {};
+
+function replaceSourceAssetUrls(html: string) {
+  return html.replace(/\/src\/[^"'<> )]+/gi, (sourceUrl) => {
+    const decoded = decodeURIComponent(sourceUrl.replace(/^\//, ""));
+    const entry = manifest[decoded];
+    if (entry?.file) return `/${entry.file}`;
+    if (/Tradinglogo\.png$/i.test(decoded)) return "/Tradinglogo.png";
+    return sourceUrl;
+  });
+}
 
 function makeBrowserGlobals(pathname: string) {
   const location = { pathname, search: "", hash: "" };
@@ -89,13 +104,15 @@ try {
     makeBrowserGlobals(route);
 
     const helmetContext: { helmet?: any } = {};
-    const appHtml = renderToString(
+    let appHtml = renderToString(
       React.createElement(
         HelmetProvider,
         { context: helmetContext },
         React.createElement(App),
       ),
     );
+
+    appHtml = replaceSourceAssetUrls(appHtml);
 
     let html = template
       .replace(/<title>[^<]*<\/title>/i, "")
@@ -119,6 +136,7 @@ try {
     ].join("\n");
 
     html = html.replace("</head>", `${head}\n  </head>`);
+    html = replaceSourceAssetUrls(html);
 
     const outputDir =
       route === "/" ? distDir : path.join(distDir, route.slice(1));

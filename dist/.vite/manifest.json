@@ -1,0 +1,454 @@
+{
+  "index.html": {
+    "file": "assets/index-DdwnyXtD.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "css": [
+      "assets/index-CXY1XwNJ.css"
+    ],
+    "assets": [
+      "assets/profileIcon-DD3uH7lF.png",
+      "assets/Mohammed Aslam K - Resume 2026-_8H0gAqe.pdf",
+      "assets/Cover-EwznKeua.png",
+      "assets/coverIG-CyKuK6vS.png",
+      "assets/Cover3-Uuaxpi4D.png",
+      "assets/Cover4-BSRqG74z.png",
+      "assets/Cover-C_RRsIFz.png",
+      "assets/Cover-BNcIP6aI.png",
+      "assets/Logolight-BHEUESc-.png",
+      "assets/LogoDark-uKQZqMio.png",
+      "assets/LogoUsage-DH3cJNF4.png",
+      "assets/ColorCodeUsage-CYsklRoZ.png",
+      "assets/BannerTypo-NBiQ5Duw.png",
+      "assets/BrandGuid-76Wxs8Wb.png",
+      "assets/AssamblyManual-Za-sUsS2.png",
+      "assets/ProductLabel-DVeP3XCm.png",
+      "assets/Stickers-nDX9HYJB.png",
+      "assets/ResearchPlanCards-B2y1-nIz.png",
+      "assets/Interviewsynthesis-CMLyEDNK.png",
+      "assets/SiteMap-CCtIBjF9.png",
+      "assets/Web 1-Byirc9Qk.png",
+      "assets/Web 2-5oYT-1ge.png",
+      "assets/Web 3-DzOacyL3.png",
+      "assets/Web 4-ellDbqx1.png",
+      "assets/Mobile 1-CbrwE1Xj.png",
+      "assets/Mobile 2-JqHsXRV7.png",
+      "assets/case-01-C-BB-H5qSE.png",
+      "assets/case-01-E-Ds3Y2gtO.png",
+      "assets/case-01-F-1yTCRt0J.png",
+      "assets/case-01-G-BbO3vhxe.png",
+      "assets/case-01-H-BxXXCHB7.png",
+      "assets/case-01-I-_Z-04MXE.png",
+      "assets/case-01-J-o0197Ed4.png",
+      "assets/case-01-K-_yLfQJqc.png",
+      "assets/case-01-L-Dyw6UHG2.png",
+      "assets/case-01-M-DN6X9Kj8.png",
+      "assets/case-01-O-DkaeJeVn.png",
+      "assets/case-01-P-CbLwzzWQ.png",
+      "assets/Logo1-D-5gnwH-.png",
+      "assets/Logo2-BtFKXjEp.png",
+      "assets/Logo3-IVc1qUlp.png",
+      "assets/Logo4-BPS0TIaG.png",
+      "assets/Researchmao-B-R7bzal.png",
+      "assets/RSitemap-JLZQthM7.png",
+      "assets/Ray01-B1ic2tdx.png",
+      "assets/Ray02-DeKfcrdI.png",
+      "assets/Ray03-DXpnoqE4.png",
+      "assets/DesignSystem-Cbm5Rh09.png",
+      "assets/Ray04-BYh9H-Ka.png",
+      "assets/Ray05-CTst_Elv.png",
+      "assets/Ray06-DwdhBuyY.png",
+      "assets/Ray07-ClJ_0mT6.png",
+      "assets/Ray08-BjhA4Utv.png",
+      "assets/img01-CXv0HET6.png",
+      "assets/MOne-0TML5da6.png",
+      "assets/MTwo-CC65TAPP.png",
+      "assets/1-C7d-2Ocn.png",
+      "assets/2-CS0OaBDw.png",
+      "assets/3-CQDJHWbC.png",
+      "assets/4-CCAIihzQ.png",
+      "assets/5-BzkEHVLX.png",
+      "assets/6-CqJ-oQpu.png",
+      "assets/7-Bg7NAvDa.png",
+      "assets/8-DRYWTGyf.png",
+      "assets/9-BZ4jMe8U.png",
+      "assets/10-awyogSIf.png",
+      "assets/11-k_eMDqyc.png",
+      "assets/12-CXZl9TxV.png",
+      "assets/13-CcXxSLDF.png",
+      "assets/14-DJfOfHkt.png",
+      "assets/15-BMVQFh4x.png",
+      "assets/SOBHAhero-CxyRMPf8.png",
+      "assets/SOBHA3-ChqM3K0A.png",
+      "assets/SOBHA4-SZHw5tl_.png",
+      "assets/boxiva1-BmtOcp3L.png",
+      "assets/boxvia3-DE85rlff.png",
+      "assets/boxvia4-BLw6AQpT.avif"
+    ]
+  },
+  "src/Images/Archives/1.png": {
+    "file": "assets/1-C7d-2Ocn.png",
+    "src": "src/Images/Archives/1.png"
+  },
+  "src/Images/Archives/10.png": {
+    "file": "assets/10-awyogSIf.png",
+    "src": "src/Images/Archives/10.png"
+  },
+  "src/Images/Archives/11.png": {
+    "file": "assets/11-k_eMDqyc.png",
+    "src": "src/Images/Archives/11.png"
+  },
+  "src/Images/Archives/12.png": {
+    "file": "assets/12-CXZl9TxV.png",
+    "src": "src/Images/Archives/12.png"
+  },
+  "src/Images/Archives/13.png": {
+    "file": "assets/13-CcXxSLDF.png",
+    "src": "src/Images/Archives/13.png"
+  },
+  "src/Images/Archives/14.png": {
+    "file": "assets/14-DJfOfHkt.png",
+    "src": "src/Images/Archives/14.png"
+  },
+  "src/Images/Archives/15.png": {
+    "file": "assets/15-BMVQFh4x.png",
+    "src": "src/Images/Archives/15.png"
+  },
+  "src/Images/Archives/2.png": {
+    "file": "assets/2-CS0OaBDw.png",
+    "src": "src/Images/Archives/2.png"
+  },
+  "src/Images/Archives/3.png": {
+    "file": "assets/3-CQDJHWbC.png",
+    "src": "src/Images/Archives/3.png"
+  },
+  "src/Images/Archives/4.png": {
+    "file": "assets/4-CCAIihzQ.png",
+    "src": "src/Images/Archives/4.png"
+  },
+  "src/Images/Archives/5.png": {
+    "file": "assets/5-BzkEHVLX.png",
+    "src": "src/Images/Archives/5.png"
+  },
+  "src/Images/Archives/6.png": {
+    "file": "assets/6-CqJ-oQpu.png",
+    "src": "src/Images/Archives/6.png"
+  },
+  "src/Images/Archives/7.png": {
+    "file": "assets/7-Bg7NAvDa.png",
+    "src": "src/Images/Archives/7.png"
+  },
+  "src/Images/Archives/8.png": {
+    "file": "assets/8-DRYWTGyf.png",
+    "src": "src/Images/Archives/8.png"
+  },
+  "src/Images/Archives/9.png": {
+    "file": "assets/9-BZ4jMe8U.png",
+    "src": "src/Images/Archives/9.png"
+  },
+  "src/Images/Archives/One/BrandGuid.png": {
+    "file": "assets/BrandGuid-76Wxs8Wb.png",
+    "src": "src/Images/Archives/One/BrandGuid.png"
+  },
+  "src/Images/Archives/One/LogoDark.png": {
+    "file": "assets/LogoDark-uKQZqMio.png",
+    "src": "src/Images/Archives/One/LogoDark.png"
+  },
+  "src/Images/Archives/One/LogoUsage.png": {
+    "file": "assets/LogoUsage-DH3cJNF4.png",
+    "src": "src/Images/Archives/One/LogoUsage.png"
+  },
+  "src/Images/Archives/One/Logolight.png": {
+    "file": "assets/Logolight-BHEUESc-.png",
+    "src": "src/Images/Archives/One/Logolight.png"
+  },
+  "src/Images/Archives/One/MOne.png": {
+    "file": "assets/MOne-0TML5da6.png",
+    "src": "src/Images/Archives/One/MOne.png"
+  },
+  "src/Images/Archives/One/MTwo.png": {
+    "file": "assets/MTwo-CC65TAPP.png",
+    "src": "src/Images/Archives/One/MTwo.png"
+  },
+  "src/Images/Archives/Two/Logo1.png": {
+    "file": "assets/Logo1-D-5gnwH-.png",
+    "src": "src/Images/Archives/Two/Logo1.png"
+  },
+  "src/Images/Archives/Two/Logo2.png": {
+    "file": "assets/Logo2-BtFKXjEp.png",
+    "src": "src/Images/Archives/Two/Logo2.png"
+  },
+  "src/Images/Archives/Two/Logo3.png": {
+    "file": "assets/Logo3-IVc1qUlp.png",
+    "src": "src/Images/Archives/Two/Logo3.png"
+  },
+  "src/Images/Archives/Two/Logo4.png": {
+    "file": "assets/Logo4-BPS0TIaG.png",
+    "src": "src/Images/Archives/Two/Logo4.png"
+  },
+  "src/Images/Case 1/case-01-A.png": {
+    "file": "assets/case-01-A-nj8HLIbb.png",
+    "src": "src/Images/Case 1/case-01-A.png"
+  },
+  "src/Images/Case 1/case-01-B.png": {
+    "file": "assets/coverIG-CyKuK6vS.png",
+    "src": "src/Images/Case 1/case-01-B.png"
+  },
+  "src/Images/Case 1/case-01-C.png": {
+    "file": "assets/case-01-C-BB-H5qSE.png",
+    "src": "src/Images/Case 1/case-01-C.png"
+  },
+  "src/Images/Case 1/case-01-E.png": {
+    "file": "assets/case-01-E-Ds3Y2gtO.png",
+    "src": "src/Images/Case 1/case-01-E.png"
+  },
+  "src/Images/Case 1/case-01-F.png": {
+    "file": "assets/case-01-F-1yTCRt0J.png",
+    "src": "src/Images/Case 1/case-01-F.png"
+  },
+  "src/Images/Case 1/case-01-G.png": {
+    "file": "assets/case-01-G-BbO3vhxe.png",
+    "src": "src/Images/Case 1/case-01-G.png"
+  },
+  "src/Images/Case 1/case-01-H.png": {
+    "file": "assets/case-01-H-BxXXCHB7.png",
+    "src": "src/Images/Case 1/case-01-H.png"
+  },
+  "src/Images/Case 1/case-01-I.png": {
+    "file": "assets/case-01-I-_Z-04MXE.png",
+    "src": "src/Images/Case 1/case-01-I.png"
+  },
+  "src/Images/Case 1/case-01-J.png": {
+    "file": "assets/case-01-J-o0197Ed4.png",
+    "src": "src/Images/Case 1/case-01-J.png"
+  },
+  "src/Images/Case 1/case-01-K.png": {
+    "file": "assets/case-01-K-_yLfQJqc.png",
+    "src": "src/Images/Case 1/case-01-K.png"
+  },
+  "src/Images/Case 1/case-01-L.png": {
+    "file": "assets/case-01-L-Dyw6UHG2.png",
+    "src": "src/Images/Case 1/case-01-L.png"
+  },
+  "src/Images/Case 1/case-01-M.png": {
+    "file": "assets/case-01-M-DN6X9Kj8.png",
+    "src": "src/Images/Case 1/case-01-M.png"
+  },
+  "src/Images/Case 1/case-01-N.png": {
+    "file": "assets/case-01-N-Cm4DdFKC.png",
+    "src": "src/Images/Case 1/case-01-N.png"
+  },
+  "src/Images/Case 1/case-01-O.png": {
+    "file": "assets/case-01-O-DkaeJeVn.png",
+    "src": "src/Images/Case 1/case-01-O.png"
+  },
+  "src/Images/Case 1/case-01-P.png": {
+    "file": "assets/case-01-P-CbLwzzWQ.png",
+    "src": "src/Images/Case 1/case-01-P.png"
+  },
+  "src/Images/Case 2/AssamblyManual.png": {
+    "file": "assets/AssamblyManual-Za-sUsS2.png",
+    "src": "src/Images/Case 2/AssamblyManual.png"
+  },
+  "src/Images/Case 2/BannerTypo.png": {
+    "file": "assets/BannerTypo-NBiQ5Duw.png",
+    "src": "src/Images/Case 2/BannerTypo.png"
+  },
+  "src/Images/Case 2/BrandGuid.png": {
+    "file": "assets/BrandGuid-76Wxs8Wb.png",
+    "src": "src/Images/Archives/One/BrandGuid.png"
+  },
+  "src/Images/Case 2/ColorCodeUsage.png": {
+    "file": "assets/ColorCodeUsage-CYsklRoZ.png",
+    "src": "src/Images/Case 2/ColorCodeUsage.png"
+  },
+  "src/Images/Case 2/Cover.png": {
+    "file": "assets/Cover-EwznKeua.png",
+    "src": "src/Images/Case 2/Cover.png"
+  },
+  "src/Images/Case 2/Interviewsynthesis.png": {
+    "file": "assets/Interviewsynthesis-CMLyEDNK.png",
+    "src": "src/Images/Case 2/Interviewsynthesis.png"
+  },
+  "src/Images/Case 2/LogoDark.png": {
+    "file": "assets/LogoDark-uKQZqMio.png",
+    "src": "src/Images/Archives/One/LogoDark.png"
+  },
+  "src/Images/Case 2/LogoUsage.png": {
+    "file": "assets/LogoUsage-DH3cJNF4.png",
+    "src": "src/Images/Archives/One/LogoUsage.png"
+  },
+  "src/Images/Case 2/Logolight.png": {
+    "file": "assets/Logolight-BHEUESc-.png",
+    "src": "src/Images/Archives/One/Logolight.png"
+  },
+  "src/Images/Case 2/Mobile 1.png": {
+    "file": "assets/Mobile 1-CbrwE1Xj.png",
+    "src": "src/Images/Case 2/Mobile 1.png"
+  },
+  "src/Images/Case 2/Mobile 2.png": {
+    "file": "assets/Mobile 2-JqHsXRV7.png",
+    "src": "src/Images/Case 2/Mobile 2.png"
+  },
+  "src/Images/Case 2/ProductLabel.png": {
+    "file": "assets/ProductLabel-DVeP3XCm.png",
+    "src": "src/Images/Case 2/ProductLabel.png"
+  },
+  "src/Images/Case 2/ResearchPlanCards.png": {
+    "file": "assets/ResearchPlanCards-B2y1-nIz.png",
+    "src": "src/Images/Case 2/ResearchPlanCards.png"
+  },
+  "src/Images/Case 2/SiteMap.png": {
+    "file": "assets/SiteMap-CCtIBjF9.png",
+    "src": "src/Images/Case 2/SiteMap.png"
+  },
+  "src/Images/Case 2/Stickers.png": {
+    "file": "assets/Stickers-nDX9HYJB.png",
+    "src": "src/Images/Case 2/Stickers.png"
+  },
+  "src/Images/Case 2/Web 1.png": {
+    "file": "assets/Web 1-Byirc9Qk.png",
+    "src": "src/Images/Case 2/Web 1.png"
+  },
+  "src/Images/Case 2/Web 2.png": {
+    "file": "assets/Web 2-5oYT-1ge.png",
+    "src": "src/Images/Case 2/Web 2.png"
+  },
+  "src/Images/Case 2/Web 3.png": {
+    "file": "assets/Web 3-DzOacyL3.png",
+    "src": "src/Images/Case 2/Web 3.png"
+  },
+  "src/Images/Case 2/Web 4.png": {
+    "file": "assets/Web 4-ellDbqx1.png",
+    "src": "src/Images/Case 2/Web 4.png"
+  },
+  "src/Images/Case 3/Cover3.png": {
+    "file": "assets/Cover3-Uuaxpi4D.png",
+    "src": "src/Images/Case 3/Cover3.png"
+  },
+  "src/Images/Case 3/DesignSystem.png": {
+    "file": "assets/DesignSystem-Cbm5Rh09.png",
+    "src": "src/Images/Case 3/DesignSystem.png"
+  },
+  "src/Images/Case 3/Logo1.png": {
+    "file": "assets/Logo1-D-5gnwH-.png",
+    "src": "src/Images/Archives/Two/Logo1.png"
+  },
+  "src/Images/Case 3/Logo2.png": {
+    "file": "assets/Logo2-BtFKXjEp.png",
+    "src": "src/Images/Archives/Two/Logo2.png"
+  },
+  "src/Images/Case 3/Logo3.png": {
+    "file": "assets/Logo3-IVc1qUlp.png",
+    "src": "src/Images/Archives/Two/Logo3.png"
+  },
+  "src/Images/Case 3/Logo4.png": {
+    "file": "assets/Logo4-BPS0TIaG.png",
+    "src": "src/Images/Archives/Two/Logo4.png"
+  },
+  "src/Images/Case 3/RSitemap.png": {
+    "file": "assets/RSitemap-JLZQthM7.png",
+    "src": "src/Images/Case 3/RSitemap.png"
+  },
+  "src/Images/Case 3/Ray01.png": {
+    "file": "assets/Ray01-B1ic2tdx.png",
+    "src": "src/Images/Case 3/Ray01.png"
+  },
+  "src/Images/Case 3/Ray02.png": {
+    "file": "assets/Ray02-DeKfcrdI.png",
+    "src": "src/Images/Case 3/Ray02.png"
+  },
+  "src/Images/Case 3/Ray03.png": {
+    "file": "assets/Ray03-DXpnoqE4.png",
+    "src": "src/Images/Case 3/Ray03.png"
+  },
+  "src/Images/Case 3/Ray04.png": {
+    "file": "assets/Ray04-BYh9H-Ka.png",
+    "src": "src/Images/Case 3/Ray04.png"
+  },
+  "src/Images/Case 3/Ray05.png": {
+    "file": "assets/Ray05-CTst_Elv.png",
+    "src": "src/Images/Case 3/Ray05.png"
+  },
+  "src/Images/Case 3/Ray06.png": {
+    "file": "assets/Ray06-DwdhBuyY.png",
+    "src": "src/Images/Case 3/Ray06.png"
+  },
+  "src/Images/Case 3/Ray07.png": {
+    "file": "assets/Ray07-ClJ_0mT6.png",
+    "src": "src/Images/Case 3/Ray07.png"
+  },
+  "src/Images/Case 3/Ray08.png": {
+    "file": "assets/Ray08-BjhA4Utv.png",
+    "src": "src/Images/Case 3/Ray08.png"
+  },
+  "src/Images/Case 3/Researchmao.png": {
+    "file": "assets/Researchmao-B-R7bzal.png",
+    "src": "src/Images/Case 3/Researchmao.png"
+  },
+  "src/Images/Case 4/Cover4.png": {
+    "file": "assets/Cover4-BSRqG74z.png",
+    "src": "src/Images/Case 4/Cover4.png"
+  },
+  "src/Images/Case 4/img01.png": {
+    "file": "assets/img01-CXv0HET6.png",
+    "src": "src/Images/Case 4/img01.png"
+  },
+  "src/Images/Cover/Cover.png": {
+    "file": "assets/Cover-EwznKeua.png",
+    "src": "src/Images/Case 2/Cover.png"
+  },
+  "src/Images/Cover/Cover3.png": {
+    "file": "assets/Cover3-Uuaxpi4D.png",
+    "src": "src/Images/Case 3/Cover3.png"
+  },
+  "src/Images/Cover/Cover4.png": {
+    "file": "assets/Cover4-BSRqG74z.png",
+    "src": "src/Images/Case 4/Cover4.png"
+  },
+  "src/Images/Cover/coverIG.png": {
+    "file": "assets/coverIG-CyKuK6vS.png",
+    "src": "src/Images/Case 1/case-01-B.png"
+  },
+  "src/Images/Mohammed Aslam K - Resume 2026.pdf": {
+    "file": "assets/Mohammed Aslam K - Resume 2026-_8H0gAqe.pdf",
+    "src": "src/Images/Mohammed Aslam K - Resume 2026.pdf"
+  },
+  "src/Images/case 5/Cover.png": {
+    "file": "assets/Cover-C_RRsIFz.png",
+    "src": "src/Images/case 5/Cover.png"
+  },
+  "src/Images/case 5/SOBHA3.png": {
+    "file": "assets/SOBHA3-ChqM3K0A.png",
+    "src": "src/Images/case 5/SOBHA3.png"
+  },
+  "src/Images/case 5/SOBHA4.png": {
+    "file": "assets/SOBHA4-SZHw5tl_.png",
+    "src": "src/Images/case 5/SOBHA4.png"
+  },
+  "src/Images/case 5/SOBHAhero.png": {
+    "file": "assets/SOBHAhero-CxyRMPf8.png",
+    "src": "src/Images/case 5/SOBHAhero.png"
+  },
+  "src/Images/case 6/Cover.png": {
+    "file": "assets/Cover-BNcIP6aI.png",
+    "src": "src/Images/case 6/Cover.png"
+  },
+  "src/Images/case 6/boxiva1.png": {
+    "file": "assets/boxiva1-BmtOcp3L.png",
+    "src": "src/Images/case 6/boxiva1.png"
+  },
+  "src/Images/case 6/boxvia3.png": {
+    "file": "assets/boxvia3-DE85rlff.png",
+    "src": "src/Images/case 6/boxvia3.png"
+  },
+  "src/Images/case 6/boxvia4.avif": {
+    "file": "assets/boxvia4-BLw6AQpT.avif",
+    "src": "src/Images/case 6/boxvia4.avif"
+  },
+  "src/Images/profileIcon.png": {
+    "file": "assets/profileIcon-DD3uH7lF.png",
+    "src": "src/Images/profileIcon.png"
+  }
+}
