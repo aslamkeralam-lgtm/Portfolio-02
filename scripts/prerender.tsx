@@ -7,6 +7,7 @@ import { createServer } from "vite";
 
 const routes = [
   "/",
+  "/case-studies",
   "/metercube",
   "/igapp",
   "/raydius",

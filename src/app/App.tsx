@@ -12,9 +12,11 @@ import TradingAppCaseStudy from "../pages/TradingAppCaseStudyPage.jsx";
 import Archives from "../pages/Archives.jsx";
 import SobhaCaseStudy from "../pages/SobhaCaseStudy";
 import BoxivaCaseStudy from "../pages/BoxivaCaseStudy";
+import { HomePage } from "../pages/HomePage";
+import { CaseStudiesPage } from "../pages/CaseStudiesPage";
 
 const getRoute = () => {
-  if (typeof window === "undefined") return "design";
+  if (typeof window === "undefined") return "home";
   const pathname = window.location.pathname;
   if (pathname === "/metercube") return "metercube";
   if (pathname === "/igapp") return "igapp";
@@ -26,7 +28,9 @@ const getRoute = () => {
   if (pathname === "/archives") return "archives";
   if (pathname === "/comingsoon") return "comingsoon";
   if (pathname === "/boxiva") return "boxiva";
-  return "design";
+  if (pathname === "/") return "home";
+  if (pathname === "/case-studies") return "case-studies";
+  return "home";
 };
 
 export default function App() {
@@ -43,7 +47,7 @@ export default function App() {
   }, [route]);
 
   const navigate = (path: string) => {
-    const targetPath = path === "design" ? "/" : `/${path}`;
+    const targetPath = path === "home" || path === "design" ? "/" : `/${path}`;
     if (targetPath !== window.location.pathname) {
       window.history.pushState(null, "", targetPath);
       setRoute(getRoute());
@@ -77,6 +81,10 @@ export default function App() {
           <Archives />
         ) : route === "boxiva" ? (
           <BoxivaCaseStudy />
+        ) : route === "home" ? (
+          <HomePage onNavigate={navigate} />
+        ) : route === "case-studies" ? (
+          <CaseStudiesPage onNavigate={navigate} />
         ) : (
           <DesignPage onNavigate={navigate} />
         )}

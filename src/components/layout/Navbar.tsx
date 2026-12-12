@@ -12,7 +12,8 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
   const [isVisible, setIsVisible] = useState(true);
   const [isScrolled, setIsScrolled] = useState(false);
   const lastScrollY = useRef(0);
-  const isHome = currentRoute === "design";
+  const isHome = currentRoute === "home";
+  const isCaseStudies = currentRoute === "case-studies";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -61,47 +62,56 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
         }`}
       >
         <div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
-          <div className="flex items-center gap-6 text-sm font-medium text-foreground">
+          <div className="flex items-center gap-5 text-sm font-medium text-foreground">
             <a
               href="/"
               onClick={(event) => {
                 event.preventDefault();
-                handleNavigate("design");
+                handleNavigate("home");
               }}
-              className="block"
+              className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2"
+              aria-label="Go to home"
             >
-              <img src={profileIcon} alt="Logo" className="h-12 w-auto" />
+              <img src={profileIcon} alt="" className="h-12 w-auto" />
             </a>
             <a
               href="/"
               onClick={(event) => {
                 event.preventDefault();
-                handleNavigate("design");
+                handleNavigate("home");
               }}
-              className="text-sm font-medium text-foreground hover:text-foreground/80"
+              className={`font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2 ${
+                isHome
+                  ? "text-foreground"
+                  : "text-foreground/70 hover:text-foreground"
+              }`}
+              aria-current={isHome ? "page" : undefined}
             >
-              <h3>Aslam K</h3>
+              Aslam K
+            </a>
+            <a
+              href="/case-studies"
+              onClick={(event) => {
+                event.preventDefault();
+                handleNavigate("case-studies");
+              }}
+              className={`transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2 ${
+                isCaseStudies
+                  ? "text-foreground"
+                  : "text-foreground/70 hover:text-foreground"
+              }`}
+              aria-current={isCaseStudies ? "page" : undefined}
+            >
+              Case Studies
             </a>
             <a
               href={resumePdf}
               target="_blank"
               rel="noopener noreferrer"
-              className="transition-colors text-foreground/70 hover:text-foreground"
+              className="transition-colors text-foreground/70 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2"
             >
               Resume
             </a>
-            {!isHome && (
-              <a
-                href="/"
-                onClick={(event) => {
-                  event.preventDefault();
-                  handleNavigate("design");
-                }}
-                className="transition-colors text-foreground/70 hover:text-foreground"
-              >
-                Other Case studies
-              </a>
-            )}
           </div>
         </div>
       </motion.nav>

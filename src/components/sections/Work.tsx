@@ -7,7 +7,7 @@ import Cover4 from "../../Images/Cover/Cover4.png";
 import SobhaCover from "../../Images/case 5/Cover.png";
 import BoxivaCover from "../../Images/case 6/Cover.png";
 
-interface CaseStudyProject {
+export interface CaseStudyProject {
   title: string;
   subtitle: string;
   description: string;
@@ -15,9 +15,11 @@ interface CaseStudyProject {
   year: string;
   imageUrl?: string;
   route?: string;
+  featured?: boolean;
+  comingSoon?: boolean;
 }
 
-const projects: CaseStudyProject[] = [
+export const projects: CaseStudyProject[] = [
   {
     title:
       "Navigating Volatility: A UX Redesign of IG's Mobile App with Crypto at the Core",
@@ -28,6 +30,7 @@ const projects: CaseStudyProject[] = [
     year: "2026",
     route: "tradingapp",
     imageUrl: Cover4, // ← your screenshot here
+    featured: true,
   },
   {
     title:
@@ -39,6 +42,7 @@ const projects: CaseStudyProject[] = [
     year: "2025",
     route: "raydius",
     imageUrl: Cover3, // ← your screenshot here
+    featured: true,
   },
   {
     title:
@@ -71,6 +75,7 @@ const projects: CaseStudyProject[] = [
     year: "2020",
     route: "sobha",
     imageUrl: SobhaCover,
+    featured: true,
   },
   {
     title: "Boxiva: Taking a Luxury Gifting Brand Online",
